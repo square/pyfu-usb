@@ -10,6 +10,8 @@ workflows:
     '.github/workflows/test.yml':
         - 'actions/checkout@v6.1.0'
         - 'astral-sh/setup-uv@v7.6.0'
+    '.github/workflows/verify-actions-lock.yml':
+        - 'actions/checkout@v6.1.0'
         - 'github/gh-actions-lock@verify/v0.5.1'
 dependencies:
     'actions/checkout@v6.1.0':

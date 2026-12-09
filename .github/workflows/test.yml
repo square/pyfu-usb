@@ -15,8 +15,6 @@ jobs:
         python-version: [ 3.8, 3.9, 3.11, 3.12 ]
     steps:
       - uses: actions/checkout@v6.1.0
-      - name: Verify actions.lock
-        uses: github/gh-actions-lock@verify/v0.5.1
       - uses: astral-sh/setup-uv@v7.6.0
       - run: uv build -p ${{ matrix.python-version }}
       - run: uv run   -p ${{ matrix.python-version }} ty check
