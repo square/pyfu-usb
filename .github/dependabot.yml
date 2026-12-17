@@ -1,0 +1,7 @@
+version: 2
+updates:
+  # Dependabot updates the `uses:` ref and its actions.lock entry in the same PR.
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
