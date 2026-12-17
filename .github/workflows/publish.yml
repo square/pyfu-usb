@@ -10,6 +10,8 @@ jobs:
     steps:
       - uses: actions/checkout@v6.1.0
       - uses: astral-sh/setup-uv@v7.6.0
+        with:
+          enable-cache: false
       - name: Build
         run: uv build
       - name: Publish
