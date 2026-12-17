@@ -15,7 +15,7 @@ jobs:
         python-version: [ 3.8, 3.9, 3.11, 3.12 ]
     steps:
       - uses: actions/checkout@v7.0.1
-      - uses: astral-sh/setup-uv@v7.6.0
+      - uses: astral-sh/setup-uv@v10.4.2
       - run: uv build -p ${{ matrix.python-version }}
       - run: uv run   -p ${{ matrix.python-version }} ty check
       - run: uv run   -p ${{ matrix.python-version }} ruff format --check
